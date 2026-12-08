@@ -28,6 +28,8 @@ body {
 }
 main{
   flex: 1;
+  max-width: 1280px;
+  margin: 0 auto;
 }
 h1,h2,h3 {
   font-family: var(--headings);
@@ -62,15 +64,20 @@ p{
   position: sticky;
   z-index: 100;
   top: 0;
-  display: flex;
-  justify-content: space-between;
-  align-items: end;
-  padding-left: clamp(10px, 4.08vw, 80px);
+  place-content: end;
 }
 .logo{
   height: auto;
   width: clamp(200px, 53.93vw,  366.86px);
   align-items: flex-start;
+}
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  padding-left: clamp(10px, 4.08vw, 80px);
+  max-width: 1440px;
+  margin: 0 auto;
 }
 /* Keyboard Navigation Hamburger*/
 .keyboard-nav{
@@ -89,7 +96,7 @@ p{
   outline: 2px solid rgb(32, 90, 214);
   outline-offset: 2px;
 }
-/* Hambuger Menu */
+/* Hamburger Menu */
 #hamburger-toggle {
   opacity: 0;
 }
@@ -150,6 +157,19 @@ p{
   border-radius: 10px;
   background: var(--background);
   z-index: 99;
+}
+.opening-hours p{
+  width: fit-content;
+  padding-bottom: 0;
+}
+#openingTime{
+  font-weight: bold;
+}
+.opening-hours .open{
+  color: #0F60BC;
+}
+.opening-hours .closed{
+  color: #bc0f0f;
 }
 /* Footer */
 hr{

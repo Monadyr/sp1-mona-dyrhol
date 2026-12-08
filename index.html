@@ -15,10 +15,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon_io/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon_io/apple-touch-icon.png">
   <title>Community Science Museum | Home</title>
+  <script src="js/script.js" defer></script>
 </head>
 <body>
 <!-- Top bar -->
   <header class="header">
+    <div class="header-content">
     <!-- Logo -->
      <a href="index.html" class="logo"><img class="logo" src="assets/Logo.png" alt="community science museum logo" width="848" height="208"></a>
 <!-- Navigation Menu -->
@@ -41,6 +43,7 @@
           <li><a href="about.html" class="nav-links">About</a></li>
         </ul>
       </nav>
+    </div>
   </header>
 
   <main>
@@ -51,9 +54,9 @@
         <p>Come join us at the Community Science Museum where we’re committed to making science accessible to all.</p>
       </header>
     </div>
-
+<!-- Add JavaScript to show opening hours -->
       <div class="opening-hours">
-      <span>Open today: <strong style="color:#0F60BC;">10:00-16:00</strong></span>
+      <p>Open today: <span id="openingTime">10:00-16:00</span></p>
       </div>
     
 <!-- Exhibition section -->
